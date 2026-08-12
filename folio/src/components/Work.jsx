@@ -2,6 +2,9 @@ import React from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import p1 from "../assets/p1.png";
+import p2 from "../assets/p2.png";
+import p3 from "../assets/p3.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -12,7 +15,7 @@ const projects = [
     description:
       "A creative developer portfolio focused on interactive experiences, smooth animations, and expressive UI.",
     tech: ["React", "GSAP", "Tailwind"],
-    image: "../src/assets/p1.png",
+    image: p1,
   },
   {
     number: "02",
@@ -20,7 +23,7 @@ const projects = [
     description:
       "A hackathon project built around creating a simple and engaging digital experience.",
     tech: ["React", "Redux", "JavaScript"],
-    image: "../src/assets/p2.png",
+    image: p2,
   },
   {
     number: "03",
@@ -28,7 +31,7 @@ const projects = [
     description:
       "A modern web experience designed for a farm brand with a focus on clean visuals and responsive design.",
     tech: ["React", "CSS", "JavaScript"],
-    image: "../src/assets/p3.png",
+    image: p3,
   },
 ];
 
@@ -80,7 +83,7 @@ const Work = () => {
       className="project-card min-w-0 flex-1"
     >
       {/* Project Image */}
-      <div className="aspect-16/9 w-full object-cover overflow-hidden rounded-3xl bg-[#009A67]/10">
+      <div className="aspect-video w-full object-cover overflow-hidden rounded-3xl bg-[#009A67]/10">
         <img
           src={project.image}
           alt={project.title}
