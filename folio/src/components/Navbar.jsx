@@ -31,7 +31,8 @@ const Navbar = () => {
   });
 
   return (
-    <div className="sticky mt-3 z-50 top-0 flex items-center justify-around rounded-4xl border border-b-black h-18 bg-amber-300 w-[70%] mx-auto">
+    
+      <nav className="my-4 flex h-18 w-[70%] items-center justify-around rounded-4xl border border-b-black bg-amber-400">
       <h1 className='logo opacity-0 font-["Instrument_Serif",serif] text-3xl'>
         Prathmesh designs
       </h1>
@@ -68,7 +69,8 @@ const Navbar = () => {
       >
         <i className="ri-github-fill text-2xl"></i>
       </a>
-    </div>
+      </nav>
+
   );
 };
 
