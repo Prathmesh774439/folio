@@ -1,0 +1,197 @@
+ @import "tailwindcss";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+:root {
+  /* =========================
+     Colors
+  ========================= */
+
+  --bg-primary: #050505;
+  --bg-secondary: #0d0d0d;
+  --bg-tertiary: #17100e;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --text-muted: #6b6b6b;
+
+  --accent: #e7492d;
+  --accent-soft: rgba(231, 73, 45, 0.28);
+  --accent-faint: rgba(231, 73, 45, 0.08);
+
+  --stroke: #000000;
+
+
+  /* =========================
+     Fonts
+  ========================= */
+
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-name: "Advent Pro", sans-serif;
+  --font-title: "Bitcount Prop Single", system-ui;
+
+
+  /* =========================
+     Typography
+  ========================= */
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-hero: clamp(5rem, 11vw, 11rem);
+
+
+  /* =========================
+     Layout
+  ========================= */
+
+  --nav-height: 90px;
+  --section-padding-x: 8vw;
+  --section-padding-top: 120px;
+  --section-padding-bottom: 60px;
+
+
+  /* =========================
+     Effects
+  ========================= */
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s ease;
+  --transition-slow: 0.8s ease;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+
+  /* =========================
+     Gradients
+  ========================= */
+
+  --hero-gradient:
+    radial-gradient(
+      circle at 75% 25%,
+      var(--accent-soft) 0%,
+      var(--accent-faint) 25%,
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      var(--bg-primary) 0%,
+      var(--bg-secondary) 50%,
+      var(--bg-tertiary) 100%
+    );
+
+
+  /* =========================
+     Shadows
+  ========================= */
+
+  --shadow-accent:
+    0 0 80px rgba(231, 73, 45, 0.15);
+
+  --shadow-card:
+    0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+
+.hero-builds {
+  width: 65%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.build {
+  font-family: var(--font-heading);
+
+  font-size: var(--text-hero);
+  font-weight: 700;
+
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #ffffff 45%,
+    var(--accent) 100%
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 2px var(--stroke);
+
+  background-clip: text;
+
+  transition: var(--transition-normal);
+}
+
+.build:hover {
+  -webkit-text-fill-color: var(--accent);
+  background: none;
+}
+
+
+/* =========================
+   Hero Side Content
+========================= */
+
+.sec-subsec {
+  width: 35%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-left: 40px;
+}
+
+
+#name {
+  font-family: var(--font-name);
+}
+
+.sec-subsec h2 {
+  font-family: var(--font-body);
+
+  font-size: clamp(1.5rem, 2.5vw, 3rem);
+  font-weight: 600;
+
+  line-height: 1.1;
+
+  color: var(--text-secondary);
+}
+
+.sec-subsec h2::first-line {
+  color: var(--text-primary);
+}
+
+#title {
+  margin-top: 20px;
+
+  font-family: var(--font-title);
+
+  font-size: clamp(1.6rem, 2.5vw, 3rem);
+  font-weight: 500;
+
+  color: var(--accent);
+
+  white-space: nowrap;
+}
